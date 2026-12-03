@@ -1,6 +1,6 @@
 plugins { id 'com.android.application' }
 android { namespace 'uk.choreography.studio'; compileSdk 35
- defaultConfig { applicationId 'uk.choreography.studio'; minSdk 26; targetSdk 34; versionCode 6; versionName '1.5' }
+ defaultConfig { applicationId 'uk.choreography.studio'; minSdk 26; targetSdk 34; versionCode 7; versionName '1.6' }
  signingConfigs { release { storeFile file('../choreography.keystore'); storePassword System.getenv('KEYSTORE_PASSWORD') ?: 'android'; keyAlias 'choreography'; keyPassword System.getenv('KEYSTORE_PASSWORD') ?: 'android' } }
  buildTypes { release { signingConfig signingConfigs.release } }
 }
