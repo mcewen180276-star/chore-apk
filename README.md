@@ -13,3 +13,6 @@ Connect Google Drive now opens the Android Google account picker before requesti
 Cloud > Browse Google Drive folders opens My Drive. Navigate folders, filter names, go up, or choose the current folder to scan. Paste link remains available. Shared drives and shortcuts are not browsed. Existing OAuth registration and signing key unchanged.
 
 V1.13: retain Drive keys; use selected root folder name and unique same-folder PDF as release matching context for cloud tracks. Rescan after updating. Cloud scan reports music/PDF counts.
+
+## V1.14
+Phone Music / Notes / Split modes, persistent compact controls and adjustable split. Tablet layout unchanged. Existing signing and storage retained.
