@@ -8,3 +8,8 @@ Enable Google Drive API in a Google Cloud project, configure OAuth consent (add 
 
 ## V1.11 Google authorization diagnostics
 Connect Google Drive now opens the Android Google account picker before requesting Drive consent via Google Play services. No web OAuth client or secret is needed. In https://console.cloud.google.com/ enable Google Drive API, configure consent and add your account as a test user if the app is in testing. Create an Android OAuth client with package uk.choreography.studio and SHA-1 6F:C6:F0:E8:BE:10:85:78:C3:B5:EA:4F:31:A7:9C:3F:D9:F3:09:DA (included release keystore). If already configured, verify the package and fingerprint match. Retry Connect; if it fails, record the displayed Google status. Tokens are still session-only; reconnect after expiration. No external browser flow or automatic token refresh implemented. Android compilation and live authorization remain untested.
+
+## V1.12
+Cloud > Browse Google Drive folders opens My Drive. Navigate folders, filter names, go up, or choose the current folder to scan. Paste link remains available. Shared drives and shortcuts are not browsed. Existing OAuth registration and signing key unchanged.
+
+V1.13: retain Drive keys; use selected root folder name and unique same-folder PDF as release matching context for cloud tracks. Rescan after updating. Cloud scan reports music/PDF counts.
