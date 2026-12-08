@@ -17,5 +17,5 @@ V1.13: retain Drive keys; use selected root folder name and unique same-folder P
 ## V1.14
 Phone Music / Notes / Split modes, persistent compact controls and adjustable split. Tablet layout unchanged. Existing signing and storage retained.
 
-## V1.15 experimental native playback
-Uses Media3 foreground playback with a staged native cache. The first play of a playlist prepares every track (including Drive downloads); allow time and free storage. The resizable Notes widget shows the current tagged PDF page and controls; Page cycles linked pages. Add from Android home screen Widgets. Native cache is temporary, not a replacement for Keep offline. This build is not device-tested. Separate widget variants, native practice loops, teaching delay and process-death resume are not implemented; verify stop-after-track and media controls on device before teaching.
+## V1.20
+Rollback to V1.14 with V1.18 app themes only. Native player and widgets removed.
